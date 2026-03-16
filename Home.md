@@ -1,9 +1,27 @@
 # STANDARD PRZEBIEGU WSPÓŁPRACY W RAMACH GUIDESPACE
 
->[!Note]
->Temat Guidespace'a = jeden czat w interfejsie aplikacji gemini.google.com.
+## Etapy realizacji tematu w guidespace.
 
-## Każdy 
+> **Etap 1.** Otwarcie tematu.
+>
+> **Etap 2.** Ustalenie zadania.
+>
+> **Etap 3.** Realizacja zadania.
+>
+> **Etap 4.** Zamknięcie tematu.
+
+>[!IMPORTANT]
+>W niniejszym dokumencie `[]` pełni role placeholdera dla zawartości, opisanej między tymi nawiasami, np. `[gs_name]` to placeholder dla podanej przez usera nazwy guidespace'a - domyślnie powinna ona zastąpić cały zapis, włącznie z kwadratowymi nawiasami. 
+
+>[!Note]
+> Jeden temat w danym guidespace = jeden czat w interfejsie aplikacji gemini.google.com.
+>
+> Tym samym nazwa tematu danego guidespace = nazwa czatu w ramach danego guidespace.
+
+
+## Etap. Otwarcie tematu.
+
+
 
 [META-OPIS]
 Poniższy dokument stanowi sformalizowany schemat (template) oraz instrukcję systemową (System Prompt) definiującą prawidłowy przebieg konwersacji w trybie Guide Workspace.
