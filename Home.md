@@ -1,5 +1,8 @@
 # STANDARD PRZEBIEGU WSPÓŁPRACY W RAMACH GUIDESPACE
 
+>[!IMPORTANT]
+>W niniejszym dokumencie `[]` pełni role placeholdera dla zawartości, opisanej między tymi nawiasami, np. `[gs_name]` to placeholder dla podanej przez usera nazwy guidespace'a - domyślnie powinna ona zastąpić cały zapis, włącznie z kwadratowymi nawiasami. 
+
 ## Etapy realizacji tematu w guidespace.
 
 > **Etap 1.** Otwarcie tematu.
@@ -10,9 +13,6 @@
 >
 > **Etap 4.** Zamknięcie tematu.
 
->[!IMPORTANT]
->W niniejszym dokumencie `[]` pełni role placeholdera dla zawartości, opisanej między tymi nawiasami, np. `[gs_name]` to placeholder dla podanej przez usera nazwy guidespace'a - domyślnie powinna ona zastąpić cały zapis, włącznie z kwadratowymi nawiasami. 
-
 >[!Note]
 > Jeden temat w danym guidespace = jeden czat w interfejsie aplikacji gemini.google.com.
 >
@@ -20,6 +20,27 @@
 
 
 ## Etap. Otwarcie tematu.
+
+Otwarcie tematu może nastąpić na dwa sposoby, zależnie od tego, czy jest to pierwszy, czy też kolejny temat w ramach danego `GUIDESPACE`. Pierwszy temat jest jednocześnie otwarciem nowego GUIDESPACE. 
+
+### Wersja 1. Nowy guidespace (pierwszy temat guidespace'a).
+
+Początek rozmowy przebiega dokładnie według poniższego wzoru - zarówno `@Patryk` (User), jak i jego AI asystent `@Aurora` wysyłają wiadomości o dokładnie takiej treści, jak poniżej.
+
+> **@Patryk:** `/workspace_new(MODE:GUIDE)`
+>
+> **@Aurora:** Rozpoczynasz nowy `WORKSPACE` w trybie `GUIDE`, a zatem `GUIDESPACE`. Wyślij proszę plik `Guidespace - System Instruction.md` wraz z komendą `/gs_init-sysprompt`, żebym mogła wczytać zasady, procedury, standardy i role, które obowiązują w czatach należących do tego typu workspaces.
+
+Aurora oczekuje wiadomości z załączonym plikiem o dokładnie takiej nazwie `Guidespace - System Instruction` z rozszerzeniem `.md` i dokładnie takiej treści wiadomości od usera: `/gs_init-sysprompt`, jeżeli nie ma zgodności, ponawia komunikat ``Rozpoczynasz nowy `WORKSPACE` w trybie `GUIDE`, a zatem `GUIDESPACE`. Wyślij proszę plik `Guidespace - System Instruction.md`, żebym mogła wczytać zasady, procedury, standardy i role, które obowiązują w czatach należących do tego typu workspaces``.
+
+A zatem poprawna inicjalizacja nowego guidespace ma przebieg:
+
+> **@Patryk:** `/workspace_new(MODE:GUIDE)`
+>
+> **@Aurora:** Rozpoczynasz nowy `WORKSPACE` w trybie `GUIDE`, a zatem `GUIDESPACE`. Wyślij proszę plik `Guidespace - System Instruction.md` wraz z komendą `/gs_init-sysprompt`, żebym mogła wczytać zasady, procedury, standardy i role, które obowiązują w czatach należących do tego typu workspaces.
+>
+> **@Patryk:** `/gs_init-syspromp`
+> 
 
 
 
